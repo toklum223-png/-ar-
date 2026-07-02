@@ -1,0 +1,6 @@
+{
+  "name": "Servis Yoklama",
+  "description": "Mobil detaylı işçi servisi yoklama, güzergah ve raporlama programı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
